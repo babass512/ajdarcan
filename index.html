@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy-like</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="topbar">
+        <div class="title">Flappy-like</div>
+        <div class="hint">Space / Click / Tap</div>
+      </header>
+
+      <div class="stage" role="application" aria-label="Flappy-like game">
+        <canvas id="game" width="420" height="640"></canvas>
+
+        <div id="overlay" class="overlay" aria-live="polite">
+          <div class="card">
+            <div id="overlayTitle" class="cardTitle">Ready</div>
+            <div id="overlayDesc" class="cardDesc">Press Space or click to start</div>
+            <div class="cardRow">
+              <div class="pill"><span class="pillLabel">Score</span><span id="score">0</span></div>
+              <div class="pill"><span class="pillLabel">Best</span><span id="best">0</span></div>
+            </div>
+            <button id="btn" class="btn" type="button">Start</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>Pure HTML5 Canvas (no deps)</span>
+      </footer>
+    </main>
+
+    <script src="./game.js" defer></script>
+  </body>
+</html>
